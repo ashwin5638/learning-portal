@@ -1,3 +1,4 @@
+
 # Learning Portal - Video Hub with Screenshot Guard & Bookmarks
 
 A full-stack MERN stack application featuring React (Vite), Tailwind CSS v4, Express, Node.js, and MongoDB. The system includes account registration, secure JWT token-based media streaming, interactive video bookmarks syncing, and layered browser-based screenshot/recording deterrence.
@@ -82,3 +83,7 @@ To raise the friction for casual capture and provide accountability, this portal
 - **OS-Level Snipping / Hardware Capture**: OS-level screenshot triggers (Snipping Tool, print-screen) communicate directly with the OS display compositor. Standard browser JS context cannot capture or block these operations. Blocking these requires compiled native wrappers (e.g. Electron with secure desktop display capture APIs) or hardware DRM.
 - **Mobile Device Capture**: iOS and Android screenshot triggers are strictly sandboxed. Bypassing this boundary requires a Capacitor or React Native container applying OS-level secure flags (e.g., `FLAG_SECURE` in Android).
 - **Media Download Interception**: Although streaming requests require JWT tokens, advanced scrapers checking the Chrome DevTools Network panel can extract media buffer chunks. Full protection requires HTTP Live Streaming (HLS) encryption keys and Widevine Content Decryption Modules.
+
+<img width="1920" height="1080" alt="Screenshot 2026-07-15 003018" src="https://github.com/user-attachments/assets/6d1cc653-c33c-4ca0-816f-bf45886e6366" /><img width="1920" height="1080" alt="Screenshot 2026-07-15 012231" src="https://github.com/user-attachments/assets/47529aad-81eb-4425-bc4c-a7977dc844d3" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-07-15 003018" src="https://github.com/user-attachments/assets/6d1cc653-c33c-4ca0-816f-bf45886e6366" />
