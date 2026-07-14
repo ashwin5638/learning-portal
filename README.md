@@ -85,5 +85,5 @@ To raise the friction for casual capture and provide accountability, this portal
 - **Media Download Interception**: Although streaming requests require JWT tokens, advanced scrapers checking the Chrome DevTools Network panel can extract media buffer chunks. Full protection requires HTTP Live Streaming (HLS) encryption keys and Widevine Content Decryption Modules.
 
 <img width="1920" height="1080" alt="Screenshot 2026-07-15 003018" src="https://github.com/user-attachments/assets/6d1cc653-c33c-4ca0-816f-bf45886e6366" /><img width="1920" height="1080" alt="Screenshot 2026-07-15 012231" src="https://github.com/user-attachments/assets/47529aad-81eb-4425-bc4c-a7977dc844d3" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-15 012455" src="https://github.com/user-attachments/assets/627cb015-0594-4a3f-b91c-eb4575f93424" />
 
-<img width="1920" height="1080" alt="Screenshot 2026-07-15 003018" src="https://github.com/user-attachments/assets/6d1cc653-c33c-4ca0-816f-bf45886e6366" />
